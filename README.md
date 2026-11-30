@@ -9,16 +9,16 @@ Estou nesta área pela paixão de aprender, construir ideias e evoluir constante
 
 ## 📫 Contactos
 
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/martim-rocha-developer/" title="LinkedIn">
-    <img src="Icons/linkedin.png" alt="LinkedIn" height="40">
+    <img src="Icons/linkedin.png" alt="LinkedIn" height="80">
   </a>
   &nbsp;
   <a href="mailto:martim.rocha.2025143@my.istec.pt" title="Email">
-    <img src="Icons/email.png" alt="Email" height="40">
+    <img src="Icons/email.png" alt="Email" height="80">
   </a>
 </p>
 
 <p align="center">
-  <img src="Icons/gato-cafe.gif" alt="Gato animado">
+  <img src="Icons/gato-cafe.gif" alt="Gato animado" height="500">
 </p>
