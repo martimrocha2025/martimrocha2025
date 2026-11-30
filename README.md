@@ -1,4 +1,4 @@
-## Olá, o meu nome é Martim Rocha
+## 🙌 Olá, o meu nome é Martim Rocha
 Sou estudante de Desenvolvimento de Software. Considero-me uma pessoa muito empenhada, que valoriza a criatividade e coloca uma enorme atenção aos detalhes em tudo o que faz.
 Estou nesta área pela paixão de aprender, construir ideias e evoluir constantemente as minhas competências técnicas e pessoais.
 
@@ -22,9 +22,7 @@ Plataforma web com operações CRUD e controlo de acessos.
 
 **Projeto Final – Plataforma de Alojamento para Estudantes do ISTEC** · PHP · Laravel · MySQL · React · JavaScript · Em grupo
 
-Projeto final do curso, desenvolvido em grupo, no qual aplicamos os conhecimentos adquiridos para criar uma plataforma web de alojamento para estudantes do ISTEC. A equipa organiza o trabalho segundo uma metodologia ágil e divide o desenvolvimento em sprints, simulando um ambiente de trabalho real.
-
-Estamos a implementar operações CRUD e funcionalidades de gestão de dados, recorrendo principalmente ao Laravel no backend e ao React no frontend.
+Projeto final do curso, desenvolvido em sprints com metodologia ágil e onde aplicámos boa parte do que aprendemos durante o curso.
 
 <br><br>
 
